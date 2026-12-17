@@ -97,8 +97,9 @@ function updateScrollEffects() {
   const scrollY = window.scrollY;
   const maxScroll = Math.max(1, document.documentElement.scrollHeight - vh);
 
-  // Top progress hairline
+  // Top progress hairline & transparent header at initial unscrolled top
   progressEl.style.width = `${clamp(scrollY / maxScroll) * 100}%`;
+  navEl.classList.toggle('nav-at-top', scrollY <= 16);
 
   // Apple Vision Pro Sticky Hero Choreography
   if (heroTrack) {
