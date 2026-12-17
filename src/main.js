@@ -21,6 +21,75 @@ const heroReveal = document.getElementById('vp-hero-reveal');
 const parallaxImgs = [...document.querySelectorAll('img[data-parallax]')];
 const keynoteEl = document.querySelector('[data-keynote-scale]');
 
+// Scroll Spy section-to-nav mapping (syncs both desktop nav & mobile drawer)
+const SPY_SECTIONS = [
+  { id: 'pains', key: 'pains' },
+  { id: 'explore-3d', key: 'explore-3d' },
+  { id: 'modes', key: 'modes' },
+  { id: 'sensory', key: 'modes' },
+  { id: 'materials', key: 'materials' },
+  { id: 'modular', key: 'materials' },
+  { id: 'decoupling', key: 'decoupling' },
+  { id: 'scale', key: 'scale' },
+  { id: 'resources', key: 'scale' },
+]
+  .map((item) => ({ ...item, el: document.getElementById(item.id) }))
+  .filter((item) => item.el);
+const spyLinks = [...document.querySelectorAll('[data-spy]')];
+let activeSpyKey = '';
+
+function updateScrollSpy(vh) {
+  let nextKey = '';
+  const threshold = Math.max(96, vh * 0.34);
+  for (const sec of SPY_SECTIONS) {
+    const top = sec.el.getBoundingClientRect().top;
+    if (top <= threshold) nextKey = sec.key;
+  }
+  if (nextKey === activeSpyKey) return;
+  activeSpyKey = nextKey;
+  for (const a of spyLinks) {
+    const isMatch = a.dataset.spy === activeSpyKey;
+    a.classList.toggle('active', isMatch);
+    if (isMatch) a.setAttribute('aria-current', 'location');
+    else a.removeAttribute('aria-current');
+  }
+}
+
+// Mobile Nav Drawer Toggle
+const menuToggleBtn = document.getElementById('nav-menu-toggle');
+const mobileDrawer = document.getElementById('mobile-nav-drawer');
+function setMobileMenu(open) {
+  if (!navEl || !menuToggleBtn || !mobileDrawer) return;
+  navEl.classList.toggle('menu-open', open);
+  menuToggleBtn.setAttribute('aria-expanded', String(open));
+  menuToggleBtn.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  mobileDrawer.setAttribute('aria-hidden', String(!open));
+}
+if (menuToggleBtn && mobileDrawer) {
+  menuToggleBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    setMobileMenu(!navEl.classList.contains('menu-open'));
+  });
+  mobileDrawer.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => setMobileMenu(false));
+  });
+  document.addEventListener('click', (e) => {
+    if (navEl.classList.contains('menu-open') && !navEl.contains(e.target)) {
+      setMobileMenu(false);
+    }
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && navEl.classList.contains('menu-open')) {
+      setMobileMenu(false);
+    }
+  });
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 960 && navEl.classList.contains('menu-open')) {
+      setMobileMenu(false);
+    }
+  });
+}
+
 let ticking = false;
 function updateScrollEffects() {
   ticking = false;
@@ -82,6 +151,9 @@ function updateScrollEffects() {
     const offset = centerNorm * speed * -180;
     img.style.transform = `scale(1.13) translate3d(0, ${offset.toFixed(1)}px, 0)`;
   }
+
+  // Scroll Spy active section highlight
+  updateScrollSpy(vh);
 
   // Keynote-style gentle scale-in on the 3D Stage container
   if (keynoteEl) {
@@ -174,7 +246,13 @@ function renderHotspotCard(hs) {
   hcTitle.textContent = hs.title;
   hcDesc.textContent = hs.desc;
   hcItems.innerHTML = hs.items.map((item) => `<li>${item}</li>`).join('');
-  dockPills.forEach((btn) => btn.classList.toggle('active', btn.dataset.hotspot === hs.id));
+  dockPills.forEach((btn) => {
+    const isMatch = btn.dataset.hotspot === hs.id;
+    btn.classList.toggle('active', isMatch);
+    if (isMatch && window.innerWidth <= 960) {
+      btn.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+    }
+  });
 }
 
 const viewer = initSuperCounterViewer({

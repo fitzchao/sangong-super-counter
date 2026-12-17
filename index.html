@@ -7,28 +7,58 @@
   <link rel="stylesheet" href="/src/styles.css" />
 </head>
 <body>
-  <!-- Apple-style Glass Sticky Nav + Scroll Progress Hairline -->
+  <!-- Apple-style Glass Sticky Nav + Scroll Spy + Mobile Drawer + Progress Hairline -->
   <header class="nav" id="site-nav">
     <div class="nav-inner">
       <a href="#top" class="nav-brand">
         <span class="brand-dot"></span>
-        <span>三工科技</span>
-        <span class="nav-sep">｜</span>
+        <span class="brand-name">三工科技</span>
+        <span class="nav-sep" aria-hidden="true">｜</span>
         <span class="nav-prod">一体式超级柜台</span>
       </a>
       <nav class="nav-links" aria-label="主导航">
-        <a href="#pains">行业痛点</a>
-        <a href="#explore-3d">3D 探索</a>
-        <a href="#modes">服务模式</a>
-        <a href="#materials">材质美学</a>
-        <a href="#decoupling">开放解耦</a>
-        <a href="#scale">轻量改造</a>
+        <a href="#pains" data-spy="pains">行业痛点</a>
+        <a href="#explore-3d" data-spy="explore-3d">3D 探索</a>
+        <a href="#modes" data-spy="modes">服务模式</a>
+        <a href="#materials" data-spy="materials">材质美学</a>
+        <a href="#decoupling" data-spy="decoupling">开放解耦</a>
+        <a href="#scale" data-spy="scale">轻量改造</a>
       </nav>
       <div class="nav-actions">
-        <a href="#explore-3d" class="btn-pill btn-pill-dark btn-sm">3D 交互体验</a>
-        <a href="#resources" class="btn-pill btn-pill-outline btn-sm">获取资料</a>
+        <a href="#explore-3d" class="btn-pill btn-pill-dark btn-sm btn-nav-3d">
+          <span class="label-desktop">3D 交互体验</span>
+          <span class="label-mobile">3D 体验</span>
+        </a>
+        <a href="#resources" class="btn-pill btn-pill-outline btn-sm btn-nav-doc">获取资料</a>
+        <button
+          type="button"
+          class="nav-menu-btn"
+          id="nav-menu-toggle"
+          aria-label="展开导航菜单"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+        >
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
       </div>
     </div>
+
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer" aria-hidden="true">
+      <nav class="mobile-nav-links" aria-label="移动端主导航">
+        <a href="#pains" data-spy="pains"><span>01</span>行业痛点</a>
+        <a href="#explore-3d" data-spy="explore-3d"><span>02</span>3D 实时探索</a>
+        <a href="#modes" data-spy="modes"><span>03</span>服务模式与声光电</a>
+        <a href="#materials" data-spy="materials"><span>04</span>四大主材与迭代</a>
+        <a href="#decoupling" data-spy="decoupling"><span>05</span>开放兼容与软硬解耦</a>
+        <a href="#scale" data-spy="scale"><span>06</span>轻量改造与选型对比</a>
+      </nav>
+      <div class="mobile-nav-ctas">
+        <a href="#explore-3d" class="btn-pill btn-pill-dark btn-sm">进入 3D 交互体验</a>
+        <a href="#resources" class="btn-pill btn-pill-outline btn-sm">获取资料 / 预约演示</a>
+      </div>
+    </div>
+
     <div class="scroll-progress" id="scroll-progress"></div>
   </header>
 
@@ -524,6 +554,7 @@
           <h2 class="section-title title-nowrap-pc">从“台面设备盒”到“桌体本体产品化”</h2>
         </div>
 
+        <p class="compare-scroll-hint" aria-hidden="true">← 左右滑动查看完整品类对比 →</p>
         <div class="compare-wrap" data-aos="fade-up" data-aos-delay="60">
           <table class="compare-table">
             <thead>
