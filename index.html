@@ -292,22 +292,38 @@
         </div>
 
         <div class="material-showcase" data-aos="zoom-in">
-          <div class="material-photo parallax-frame">
-            <img src="./renders/06_closeup_acrylic.jpg" alt="碳纤维与半透明亚克力材质细节" data-parallax="0.16" />
+          <div class="material-photo parallax-frame" id="material-photo">
+            <img class="material-layer is-active" data-color="teal" src="./renders/06_acrylic_teal.jpg" alt="烟熏青绿 · 碳纤维与半透明磨砂亚克力材质细节" data-parallax="0.16" />
+            <img class="material-layer" data-color="olive" src="./renders/06_acrylic_olive.jpg" alt="三工橄榄绿 · 碳纤维与半透明磨砂亚克力材质细节" data-parallax="0.16" loading="lazy" decoding="async" />
+            <img class="material-layer" data-color="frost" src="./renders/06_acrylic_frost.jpg" alt="雾白全透 · 碳纤维与高透亚克力材质细节" data-parallax="0.16" loading="lazy" decoding="async" />
+            <img class="material-layer" data-color="slate" src="./renders/06_acrylic_slate.jpg" alt="莫兰迪灰蓝 · 碳纤维与半透明磨砂亚克力材质细节" data-parallax="0.16" loading="lazy" decoding="async" />
+            <img class="material-layer" data-color="apricot" src="./renders/06_acrylic_apricot.jpg" alt="暖杏活力色 · 碳纤维与半透明磨砂亚克力材质细节" data-parallax="0.16" loading="lazy" decoding="async" />
+            <div class="view-caption swatch-photo-caption" id="swatch-caption">
+              <span class="swatch-dot-mini" id="swatch-dot-mini" style="background:#5a8f8e"></span>
+              <span id="swatch-caption-text">烟熏青绿 · 半透磨砂亚克力</span>
+            </div>
           </div>
           <div class="material-summary">
-            <span class="pill-note">色彩适配 · 半透明可换色</span>
+            <span class="pill-note" id="material-pill-note">色彩适配 · 半透明可换色</span>
             <h3>不动墙面地面，也能提亮整座大厅</h3>
             <p>
               亚克力支持全透、半透与磨砂工艺，保留通透感的同时可按批次定制多巴胺色、水果色或莫兰迪色系，呼应大厅既有装修或点亮素色空间。
             </p>
-            <div class="swatch-bar">
-              <span class="swatch-label">推荐色系示意：</span>
-              <span class="swatch" style="background:#5a8f8e" title="烟熏青绿"></span>
-              <span class="swatch" style="background:#667d34" title="三工橄榄绿"></span>
-              <span class="swatch" style="background:#dce4e6" title="雾白全透"></span>
-              <span class="swatch" style="background:#8a99a8" title="莫兰迪灰蓝"></span>
-              <span class="swatch" style="background:#d98a5b" title="暖杏活力色"></span>
+            <div class="swatch-bar" role="group" aria-label="亚克力推荐色系切换">
+              <span class="swatch-label">点击试换色系：</span>
+              <button type="button" class="swatch active" data-color="teal" style="--swatch-hex:#5a8f8e" title="烟熏青绿" aria-label="切换为烟熏青绿" aria-pressed="true"></button>
+              <button type="button" class="swatch" data-color="olive" style="--swatch-hex:#667d34" title="三工橄榄绿" aria-label="切换为三工橄榄绿" aria-pressed="false"></button>
+              <button type="button" class="swatch" data-color="frost" style="--swatch-hex:#dce4e6" title="雾白全透" aria-label="切换为雾白全透" aria-pressed="false"></button>
+              <button type="button" class="swatch" data-color="slate" style="--swatch-hex:#8a99a8" title="莫兰迪灰蓝" aria-label="切换为莫兰迪灰蓝" aria-pressed="false"></button>
+              <button type="button" class="swatch" data-color="apricot" style="--swatch-hex:#d98a5b" title="暖杏活力色" aria-label="切换为暖杏活力色" aria-pressed="false"></button>
+            </div>
+            <div class="swatch-meta" aria-live="polite">
+              <div class="swatch-meta-head">
+                <strong id="swatch-name">烟熏青绿</strong>
+                <span class="swatch-sep">·</span>
+                <span id="swatch-finish">半透磨砂工艺</span>
+              </div>
+              <p id="swatch-scene">冷静通透的青绿层次，呼应现代政务大厅的理性秩序感</p>
             </div>
           </div>
         </div>

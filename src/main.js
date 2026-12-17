@@ -252,7 +252,101 @@ modePills.forEach((btn) => {
 });
 
 // =========================================================================
-// 5. CONSULTATION MODAL
+// 5. ACRYLIC COLORWAY SWITCHER (S06)
+// =========================================================================
+const SWATCH_DATA = {
+  teal: {
+    name: '烟熏青绿',
+    hex: '#5a8f8e',
+    accent: '#3e6e6d',
+    finish: '半透磨砂工艺',
+    caption: '烟熏青绿 · 半透磨砂亚克力',
+    scene: '冷静通透的青绿层次，呼应现代政务大厅的理性秩序感',
+  },
+  olive: {
+    name: '三工橄榄绿',
+    hex: '#667d34',
+    accent: '#546927',
+    finish: '半透磨砂工艺',
+    caption: '三工橄榄绿 · 品牌定制亚克力',
+    scene: '温润自然的生态绿意，柔化公共空间冷硬氛围并契合绿色采购语境',
+  },
+  frost: {
+    name: '雾白全透',
+    hex: '#dce4e6',
+    accent: '#5d6b73',
+    finish: '92% 高透光轻雾工艺',
+    caption: '雾白全透 · 92% 高透亚克力',
+    scene: '极简纯净的轻盈视觉，零违和融入任意既有大理石、木饰面或素白大厅',
+  },
+  slate: {
+    name: '莫兰迪灰蓝',
+    hex: '#8a99a8',
+    accent: '#506478',
+    finish: '低饱和莫兰迪磨砂',
+    caption: '莫兰迪灰蓝 · 半透磨砂亚克力',
+    scene: '克制沉稳的建筑灰蓝色调，适合旗舰级政务中心与综合审批大厅',
+  },
+  apricot: {
+    name: '暖杏活力色',
+    hex: '#d98a5b',
+    accent: '#b36132',
+    finish: '水果多巴胺半透工艺',
+    caption: '暖杏活力色 · 多巴胺定制亚克力',
+    scene: '点亮素色老旧大厅的温暖活力焦点，显著提升群众办事的情绪温度',
+  },
+};
+
+const swatchBtns = [...document.querySelectorAll('.swatch-bar .swatch')];
+const materialLayers = [...document.querySelectorAll('#material-photo .material-layer')];
+const swatchDotMini = document.getElementById('swatch-dot-mini');
+const swatchCaptionText = document.getElementById('swatch-caption-text');
+const swatchNameEl = document.getElementById('swatch-name');
+const swatchFinishEl = document.getElementById('swatch-finish');
+const swatchSceneEl = document.getElementById('swatch-scene');
+const materialPillNote = document.getElementById('material-pill-note');
+
+function selectMaterialColor(key) {
+  const info = SWATCH_DATA[key];
+  if (!info) return;
+  swatchBtns.forEach((btn) => {
+    const isMatch = btn.dataset.color === key;
+    btn.classList.toggle('active', isMatch);
+    btn.setAttribute('aria-pressed', String(isMatch));
+  });
+  materialLayers.forEach((img) => {
+    img.classList.toggle('is-active', img.dataset.color === key);
+  });
+  if (swatchDotMini) swatchDotMini.style.backgroundColor = info.hex;
+  if (swatchCaptionText) swatchCaptionText.textContent = info.caption;
+  if (swatchNameEl) swatchNameEl.textContent = info.name;
+  if (swatchFinishEl) swatchFinishEl.textContent = info.finish;
+  if (swatchSceneEl) swatchSceneEl.textContent = info.scene;
+  if (materialPillNote) materialPillNote.style.color = info.accent;
+}
+
+swatchBtns.forEach((btn) => {
+  btn.addEventListener('click', () => selectMaterialColor(btn.dataset.color));
+});
+
+// Preload all 5 acrylic renders once S06 enters near viewport for instant switching
+const materialsSec = document.getElementById('materials');
+if (materialsSec) {
+  const preloadObserver = new IntersectionObserver(
+    (entries) => {
+      if (!entries.some((e) => e.isIntersecting)) return;
+      materialLayers.forEach((img) => {
+        img.loading = 'eager';
+      });
+      preloadObserver.disconnect();
+    },
+    { rootMargin: '400px 0px' }
+  );
+  preloadObserver.observe(materialsSec);
+}
+
+// =========================================================================
+// 6. CONSULTATION MODAL
 // =========================================================================
 const modal = document.getElementById('consult-modal');
 document.getElementById('btn-consult').addEventListener('click', () => (modal.hidden = false));
