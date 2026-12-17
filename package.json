@@ -1,0 +1,17 @@
+{
+  "name": "sangong-super-counter-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host --port 5178",
+    "build": "vite build",
+    "preview": "vite preview --host --port 5178"
+  },
+  "dependencies": {
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "vite": "^4.5.5"
+  }
+}
