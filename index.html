@@ -1,0 +1,626 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>一体式超级柜台 · 三工科技 Integrated Super Counter</title>
+  
+  <script type="module" crossorigin src="./assets/index-46ffb4a8.js"></script>
+  <link rel="stylesheet" href="./assets/index-3f6603f2.css">
+</head>
+<body>
+  <!-- Apple-style Glass Sticky Nav + Scroll Spy + Mobile Drawer + Progress Hairline -->
+  <header class="nav nav-at-top" id="site-nav">
+    <div class="nav-inner">
+      <a href="#top" class="nav-brand">
+        <span class="brand-dot"></span>
+        <span class="brand-name">三工科技</span>
+        <span class="nav-sep" aria-hidden="true">｜</span>
+        <span class="nav-prod">一体式超级柜台</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#pains" data-spy="pains">行业痛点</a>
+        <a href="#explore-3d" data-spy="explore-3d">3D 探索</a>
+        <a href="#modes" data-spy="modes">服务模式</a>
+        <a href="#materials" data-spy="materials">材质美学</a>
+        <a href="#decoupling" data-spy="decoupling">开放解耦</a>
+        <a href="#scale" data-spy="scale">轻量改造</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#explore-3d" class="btn-pill btn-pill-dark btn-sm btn-nav-3d">
+          <span class="label-desktop">3D 交互体验</span>
+          <span class="label-mobile">3D 体验</span>
+        </a>
+        <a href="#resources" class="btn-pill btn-pill-outline btn-sm btn-nav-doc">获取资料</a>
+        <button
+          type="button"
+          class="nav-menu-btn"
+          id="nav-menu-toggle"
+          aria-label="展开导航菜单"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+        >
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer" aria-hidden="true">
+      <nav class="mobile-nav-links" aria-label="移动端主导航">
+        <a href="#pains" data-spy="pains"><span>01</span>行业痛点</a>
+        <a href="#explore-3d" data-spy="explore-3d"><span>02</span>3D 实时探索</a>
+        <a href="#modes" data-spy="modes"><span>03</span>服务模式与声光电</a>
+        <a href="#materials" data-spy="materials"><span>04</span>四大主材与迭代</a>
+        <a href="#decoupling" data-spy="decoupling"><span>05</span>开放兼容与软硬解耦</a>
+        <a href="#scale" data-spy="scale"><span>06</span>轻量改造与选型对比</a>
+      </nav>
+      <div class="mobile-nav-ctas">
+        <a href="#explore-3d" class="btn-pill btn-pill-dark btn-sm">进入 3D 交互体验</a>
+        <a href="#resources" class="btn-pill btn-pill-outline btn-sm">获取资料 / 预约演示</a>
+      </div>
+    </div>
+
+    <div class="scroll-progress" id="scroll-progress"></div>
+  </header>
+
+  <main id="top">
+    <!-- S01: APPLE VISION PRO STYLE STICKY FULL-BLEED HERO + SCROLL SCRIM REVEAL -->
+    <section class="vp-hero-track" id="vp-hero-track" aria-label="一体式超级柜台首屏">
+      <div class="vp-hero-sticky">
+        <!-- Full-bleed studio turntable video + 2.5K poster fallback -->
+        <div class="vp-hero-media" id="vp-hero-media">
+          <video
+            id="vp-hero-video"
+            class="vp-hero-img"
+            src="./videos/hero-turntable.mp4"
+            poster="./renders/01_hero_light.jpg"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="auto"
+          ></video>
+        </div>
+
+        <!-- Subtle bottom gradient for crisp bottom-left lockup readability on light studio -->
+        <div class="vp-hero-corner-vignette" id="vp-corner-vignette"></div>
+
+        <!-- Initial State: Bottom-Left Product Name Lockup (Apple Vision Pro signature) -->
+        <div class="vp-hero-lockup" id="vp-hero-lockup">
+          <p class="vp-lockup-brand">三工科技 · SANGONG</p>
+          <h1 class="vp-lockup-title">一体式超级柜台</h1>
+          <p class="vp-lockup-en">INTEGRATED SUPER COUNTER</p>
+          <div class="vp-scroll-cue">
+            <span class="cue-mouse"><span class="cue-wheel"></span></span>
+            <span>向下滚动，探索窗口革新</span>
+          </div>
+        </div>
+
+        <!-- Scroll-Triggered Frosted Dark Scrim Mask -->
+        <div class="vp-hero-scrim" id="vp-hero-scrim"></div>
+
+        <!-- Revealed Hero Copy & CTAs (emerges cleanly over scrim as user scrolls) -->
+        <div class="vp-hero-reveal" id="vp-hero-reveal">
+          <div class="vp-reveal-inner">
+            <p class="eyebrow eyebrow-accent">三工科技 · 一体式超级柜台 ｜ INTEGRATED SUPER COUNTER</p>
+            <h2 class="hero-title hero-title-light">把整个窗口，做成一件产品</h2>
+            <p class="hero-sub hero-sub-light">
+              <strong>一次装配，持续进化。</strong>将桌体、28 项常用设备、桌下收纳与强弱电走线统筹为一，告别临时拼装，从交付第一天起即可投用。
+            </p>
+            <div class="pill-row hero-tags">
+              <span class="tag-pill tag-pill-glass">三大服务模式随需切换</span>
+              <span class="tag-pill tag-pill-glass">无醛无苯免散味</span>
+              <span class="tag-pill tag-pill-glass">既有设备开放利旧</span>
+              <span class="tag-pill tag-pill-glass">软硬解耦不捆绑</span>
+            </div>
+            <div class="hero-cta">
+              <a href="#explore-3d" class="btn-pill btn-pill-white">进入 3D 实时交互体验 ↓</a>
+              <a href="#resources" class="btn-pill btn-pill-glass">下载产品快速指南 &rsaquo;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- S02: 6 INDUSTRY PAIN POINTS (Staggered AOS + VisionOS subtle tilt) -->
+    <section id="pains" class="section section-tint">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <p class="eyebrow">WHY RETHINK THE COUNTER · 痛点直击</p>
+          <h2 class="section-title">你是不是也在大厅建设与运维中，<br class="br-desktop" />遇到过这些难题？</h2>
+        </div>
+        <div class="pain-grid">
+          <a href="#scale" class="pain-card tilt-card" data-aos="fade-up" data-aos-delay="0">
+            <span class="pain-tag">PAIN 01 · 立项受阻</span>
+            <h3>只想把窗口弄好，<br />答复却是整层装修</h3>
+            <span class="pain-link">查看零硬装微更新解法 &rarr;</span>
+          </a>
+          <a href="#modes" class="pain-card tilt-card" data-aos="fade-up" data-aos-delay="80">
+            <span class="pain-tag">PAIN 02 · 潮汐拥堵</span>
+            <h3>高峰排长队，<br />低谷窗口空转</h3>
+            <span class="pain-link">查看体量弹性排布 &rarr;</span>
+          </a>
+          <a href="#modes" class="pain-card tilt-card" data-aos="fade-up" data-aos-delay="160">
+            <span class="pain-tag">PAIN 03 · 模式转型</span>
+            <h3>要做肩并肩帮办，<br />第一步却是拆柜台</h3>
+            <span class="pain-link">查看三模式无缝切换 &rarr;</span>
+          </a>
+          <a href="#explore-3d" class="pain-card tilt-card" data-aos="fade-up" data-aos-delay="60">
+            <span class="pain-tag">PAIN 04 · 线缆成灾</span>
+            <h3>一个窗口十几根线，<br />桌下全是插排</h3>
+            <span class="pain-link">3D 探查强弱电空腔 &rarr;</span>
+          </a>
+          <a href="#decoupling" class="pain-card tilt-card" data-aos="fade-up" data-aos-delay="140">
+            <span class="pain-tag">PAIN 05 · 利旧受限</span>
+            <h3>设备没到报废年限，<br />却被迫一起换掉</h3>
+            <span class="pain-link">查看 6 类旧设备利旧 &rarr;</span>
+          </a>
+          <a href="#decoupling" class="pain-card tilt-card" data-aos="fade-up" data-aos-delay="220">
+            <span class="pain-tag">PAIN 06 · 软硬捆绑</span>
+            <h3>买了硬件，<br />就必须跟着买他的软件</h3>
+            <span class="pain-link">查看软硬彻底解耦 &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- S03: DARK APPLE PRO 3D INTERACTIVE SHOWCASE (Keynote Scale-In + Real WebGL 3D) -->
+    <section id="explore-3d" class="section section-dark stage-3d-section">
+      <div class="container">
+        <div class="section-head section-head-dark section-head-wide" data-aos="fade-up">
+          <p class="eyebrow eyebrow-accent">01 ONE WINDOW, ONE PRODUCT · 交互式 3D 深度探索</p>
+          <h2 class="section-title title-nowrap-pc">28 项集成设备，归于一张桌面之内</h2>
+          <p class="section-desc">
+            自由拖拽 360° 旋转、双指/滚轮缩放，点击模型上的 3D 空间热点或下方六大系统胶囊，体验平滑飞镜聚焦。
+          </p>
+        </div>
+
+        <div class="viewer-shell keynote-scale" data-keynote-scale>
+          <div id="three-container" class="three-container">
+            <div id="three-loader" class="three-loader">
+              <div class="spinner"></div>
+              <p id="loader-text">正在加载一体式超级柜台 3D 模型（6.9 MB Draco）…</p>
+            </div>
+            <!-- 3D Projected Hotspot Layer -->
+            <div id="hotspot-layer" class="hotspot-layer"></div>
+          </div>
+
+          <div class="viewer-hud-top">
+            <span class="hud-chip">🖱 拖拽 360° 旋转 · 滚轮缩放</span>
+            <button id="btn-toggle-pins" class="hud-btn active" type="button">热点标注：开</button>
+            <button id="btn-reset-cam" class="hud-btn" type="button">重置全景</button>
+          </div>
+
+          <aside id="hotspot-card" class="hotspot-card" aria-live="polite">
+            <div class="hc-top">
+              <span id="hc-badge" class="hc-badge">全景概览 · 6 大系统</span>
+              <button id="hc-close" class="hc-close" type="button" aria-label="重置视图">&times;</button>
+            </div>
+            <h3 id="hc-title" class="hc-title">整机一体统筹设计</h3>
+            <p id="hc-desc" class="hc-desc">
+              以桌体本体为产品，将 28 项常用设备（按唯一件计）、桌下双资料收纳与强弱电走线统筹集成。点击任意空间热点或下方系统标签，近距离查看细节。
+            </p>
+            <ul id="hc-items" class="hc-items">
+              <li>面宽 1500–1600 mm · 进深 2000–3000 mm · 台面高 750–780 mm</li>
+              <li>无醛无苯无 TVOC · 交付即可投用</li>
+              <li>单窗口 10–15 根线缆全部暗藏桌体空腔</li>
+            </ul>
+          </aside>
+
+          <div class="viewer-dock" role="tablist" aria-label="六大功能系统视角">
+            <button class="dock-pill active" data-hotspot="overview" type="button">整机全景</button>
+            <button class="dock-pill" data-hotspot="sys1" type="button">01 桌面收纳 A–C</button>
+            <button class="dock-pill" data-hotspot="sys2" type="button">02 业务受理 D–L</button>
+            <button class="dock-pill" data-hotspot="sys3" type="button">03 办公设备 M–R</button>
+            <button class="dock-pill" data-hotspot="sys4" type="button">04 桌下收纳 S–U</button>
+            <button class="dock-pill" data-hotspot="sys5" type="button">05 强弱电空腔 V–Z</button>
+            <button class="dock-pill" data-hotspot="sys6" type="button">06 活动家具 α/β</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- S04: SERVICE MODES & FLEXIBILITY (Split AOS + Parallax Visual) -->
+    <section id="modes" class="section section-light">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <p class="eyebrow">02 SERVICE MODES &amp; FLEXIBILITY · 服务模式与体量弹性</p>
+          <h2 class="section-title">一张桌本体，覆盖全类型办事场景</h2>
+          <p class="section-desc">
+            三种主力模式已交付、两种形态可扩展。无需拆柜台、不牵动大厅装修，窗口数量随潮汐人流灵活增减，摆位随时重组。
+          </p>
+        </div>
+
+        <div class="modes-layout">
+          <div class="modes-copy" data-aos="fade-right">
+            <div class="mode-tabs" role="tablist">
+              <button class="mode-pill active" data-mode="face" type="button">面对面受办</button>
+              <button class="mode-pill" data-mode="side" type="button">肩并肩帮办</button>
+              <button class="mode-pill" data-mode="dual" type="button">双席位联办</button>
+            </div>
+            <div id="mode-detail" class="mode-detail">
+              <span class="mode-status">已交付主力模式 · M001</span>
+              <h3 id="mode-heading">面对面受办：常规高频业务的标准秩序</h3>
+              <p id="mode-text">
+                工作人员与群众相对而坐，业务受理设备自然对位，适合咨询、递交材料、身份核验与电子签字确认；双侧操作区互不侵占。
+              </p>
+            </div>
+            <div class="mode-ext">
+              <div class="ext-box" data-aos="fade-up" data-aos-delay="80">
+                <h4>两种模式可扩展</h4>
+                <p><strong>个人自助办</strong> · <strong>一对多协办</strong>——随业务演进无缝重组，一次采购承接未来全部窗口形态。</p>
+              </div>
+              <div class="ext-box" data-aos="fade-up" data-aos-delay="160">
+                <h4>潮汐体量弹性</h4>
+                <p>窗口数量可增可减、管线手拉手穿行关联，从容应对“应进必进”集中入驻与高峰排队潮汐。</p>
+              </div>
+            </div>
+          </div>
+          <div class="modes-visual parallax-frame" data-aos="fade-left">
+            <img id="mode-img" src="./renders/02_citizen_view.jpg" alt="服务模式视角展示" data-parallax="0.14" />
+            <div class="view-caption" id="mode-caption">当前视角：面对面受办 · 受理对象视角 (a)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- S05: DARK TECH DETAILS & SENSORY EXPERIENCE (Parallax Layers) -->
+    <section id="sensory" class="section section-dark">
+      <div class="container">
+        <div class="section-head section-head-dark" data-aos="fade-up">
+          <p class="eyebrow eyebrow-accent">03 SENSORY &amp; TECH DETAILS · 科技细节与多感官体验</p>
+          <h2 class="section-title">让政务大厅，轻盈地呼吸</h2>
+          <p class="section-desc">
+            超越冰冷铁盒的工具属性，由功能层迈向体验层。以克制的灯光细节、内置香氛与自然绿植，柔化政务空间严肃感。
+          </p>
+        </div>
+
+        <div class="sensory-grid">
+          <div class="sensory-hero parallax-frame" data-aos="zoom-in">
+            <img src="./renders/04_dark_tech_hero.jpg" alt="深色科技光影棚拍" data-parallax="0.16" />
+            <div class="sensory-overlay">
+              <span class="badge-dark">科技识别点</span>
+              <h3>柔和氛围灯与透明 LED 叫号屏</h3>
+              <p>纤薄轮廓下的克制光效，叫号屏透明悬浮不遮挡视线，双目识别与高拍操作顺手自然。</p>
+            </div>
+          </div>
+          <div class="sensory-stack">
+            <div class="sensory-card parallax-frame" data-aos="fade-up" data-aos-delay="100">
+              <div class="sc-img-wrap">
+                <img src="./renders/05_closeup_devices.jpg" alt="业务受理区交互细节特写" data-parallax="0.12" />
+              </div>
+              <div class="sc-body">
+                <h4>全套受理交互近景</h4>
+                <p>好差评评价器、电容笔、拾音器与双目摄像头嵌入台面，无需群众扭身迁就。</p>
+              </div>
+            </div>
+            <div class="sensory-mini-row">
+              <div class="mini-dark-card tilt-card" data-aos="fade-up" data-aos-delay="160">
+                <span class="mini-kicker">嗅觉 · 香氛集成 (H)</span>
+                <h4>内置香氛模块</h4>
+                <p>香气轻柔环绕办事区域，缓解高密度大厅等待情绪。</p>
+              </div>
+              <div class="mini-dark-card tilt-card" data-aos="fade-up" data-aos-delay="240">
+                <span class="mini-kicker">自然 · 绿植集成</span>
+                <h4>桌尾收头自然植入</h4>
+                <p>支持小/大盆栽与艺术隔断叠加，提升停留舒适与满意度。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- S06: MATERIALS & VISUAL LIGHTNESS (Parallax + 4-Card Stagger) -->
+    <section id="materials" class="section section-tint">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <p class="eyebrow">04 MATERIALS &amp; AESTHETICS · 零醛环保 · 四大主材 · 色彩适配</p>
+          <h2 class="section-title">新厅装完即可使用，没有散味期</h2>
+          <p class="section-desc">
+            从源头规避人造板脲醛胶醛源（板材甲醛释放周期可达 3–5 年），无甲醛、无苯、无 TVOC，材质声明可随项目提供。
+          </p>
+        </div>
+
+        <div class="material-showcase" data-aos="zoom-in">
+          <div class="material-photo parallax-frame" id="material-photo">
+            <img class="material-layer is-active" data-color="teal" src="./renders/06_acrylic_teal.jpg" alt="烟熏青绿 · 碳纤维与半透明磨砂亚克力材质细节" data-parallax="0.16" />
+            <img class="material-layer" data-color="olive" src="./renders/06_acrylic_olive.jpg" alt="三工橄榄绿 · 碳纤维与半透明磨砂亚克力材质细节" data-parallax="0.16" loading="lazy" decoding="async" />
+            <img class="material-layer" data-color="frost" src="./renders/06_acrylic_frost.jpg" alt="雾白全透 · 碳纤维与高透亚克力材质细节" data-parallax="0.16" loading="lazy" decoding="async" />
+            <img class="material-layer" data-color="slate" src="./renders/06_acrylic_slate.jpg" alt="莫兰迪灰蓝 · 碳纤维与半透明磨砂亚克力材质细节" data-parallax="0.16" loading="lazy" decoding="async" />
+            <img class="material-layer" data-color="apricot" src="./renders/06_acrylic_apricot.jpg" alt="暖杏活力色 · 碳纤维与半透明磨砂亚克力材质细节" data-parallax="0.16" loading="lazy" decoding="async" />
+            <div class="view-caption swatch-photo-caption" id="swatch-caption">
+              <span class="swatch-dot-mini" id="swatch-dot-mini" style="background:#5a8f8e"></span>
+              <span id="swatch-caption-text">烟熏青绿 · 半透磨砂亚克力</span>
+            </div>
+          </div>
+          <div class="material-summary">
+            <span class="pill-note" id="material-pill-note">色彩适配 · 半透明可换色</span>
+            <h3>不动墙面地面，也能提亮整座大厅</h3>
+            <p>
+              亚克力支持全透、半透与磨砂工艺，保留通透感的同时可按批次定制多巴胺色、水果色或莫兰迪色系，呼应大厅既有装修或点亮素色空间。
+            </p>
+            <div class="swatch-bar" role="group" aria-label="亚克力推荐色系切换">
+              <span class="swatch-label">点击试换色系：</span>
+              <button type="button" class="swatch active" data-color="teal" style="--swatch-hex:#5a8f8e" title="烟熏青绿" aria-label="切换为烟熏青绿" aria-pressed="true"></button>
+              <button type="button" class="swatch" data-color="olive" style="--swatch-hex:#667d34" title="三工橄榄绿" aria-label="切换为三工橄榄绿" aria-pressed="false"></button>
+              <button type="button" class="swatch" data-color="frost" style="--swatch-hex:#dce4e6" title="雾白全透" aria-label="切换为雾白全透" aria-pressed="false"></button>
+              <button type="button" class="swatch" data-color="slate" style="--swatch-hex:#8a99a8" title="莫兰迪灰蓝" aria-label="切换为莫兰迪灰蓝" aria-pressed="false"></button>
+              <button type="button" class="swatch" data-color="apricot" style="--swatch-hex:#d98a5b" title="暖杏活力色" aria-label="切换为暖杏活力色" aria-pressed="false"></button>
+            </div>
+            <div class="swatch-meta" aria-live="polite">
+              <div class="swatch-meta-head">
+                <strong id="swatch-name">烟熏青绿</strong>
+                <span class="swatch-sep">·</span>
+                <span id="swatch-finish">半透磨砂工艺</span>
+              </div>
+              <p id="swatch-scene">冷静通透的青绿层次，呼应现代政务大厅的理性秩序感</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mat-cards">
+          <article class="mat-card tilt-card" data-aos="fade-up" data-aos-delay="0">
+            <div class="mat-head">
+              <span class="mat-layer">结构层 · 骨</span>
+              <h3>钣金金属</h3>
+              <span class="mat-en">SHEET METAL · STEEL / ALUMINIUM</span>
+            </div>
+            <ul>
+              <li><strong>无限循环不降级</strong>：每吨废钢减少 1.6 吨 CO₂，电炉短流程碳排仅为长流程 1/5</li>
+              <li><strong>安全耐用</strong>：高强度精密折弯、A 级不燃、表面可复涂翻新</li>
+              <li><strong>绿色采购加分</strong>：可拆连接实现零件级回收，<strong>可直接支撑绿色采购申报与 ESG</strong></li>
+            </ul>
+          </article>
+
+          <article class="mat-card tilt-card" data-aos="fade-up" data-aos-delay="90">
+            <div class="mat-head">
+              <span class="mat-layer">造型层 · 形</span>
+              <h3>碳纤维</h3>
+              <span class="mat-en">CARBON FIBRE · CFRP</span>
+            </div>
+            <ul>
+              <li><strong>极致轻强</strong>：比强度极高、重量仅约为钢的 1/5，搬运入场更轻便</li>
+              <li><strong>结构稳定</strong>：近零热膨胀系数，常年使用不变形</li>
+              <li><strong>纤薄一体成型</strong>：支持大跨度薄壁造型，成就金属做不到的轻盈轮廓与模式转型前提</li>
+            </ul>
+          </article>
+
+          <article class="mat-card tilt-card" data-aos="fade-up" data-aos-delay="180">
+            <div class="mat-head">
+              <span class="mat-layer">细节层 · 透</span>
+              <h3>亚克力</h3>
+              <span class="mat-en">ACRYLIC · PMMA</span>
+            </div>
+            <ul>
+              <li><strong>92% 高透光与安全</strong>：密度约为玻璃一半，抗冲击力 10 倍，破碎不产生锐角碎片</li>
+              <li><strong>半透明可换色</strong>：有色不影响通透层次，提供情绪价值并柔化空间</li>
+              <li><strong>同级化学循环</strong>：可解聚还原 MMA 单体，100% 回收料牌号已商用</li>
+            </ul>
+          </article>
+
+          <article class="mat-card tilt-card" data-aos="fade-up" data-aos-delay="270">
+            <div class="mat-head">
+              <span class="mat-layer">台面层 · 面</span>
+              <h3>人造石 · 实体面材</h3>
+              <span class="mat-en">SOLID SURFACE（非石英石）</span>
+            </div>
+            <ul>
+              <li><strong>健康与卫生</strong>：明确选用实体面材（区分石英石，规避矽肺风险），无孔抗菌、清洁剂依赖低</li>
+              <li><strong>无缝可修复</strong>：无缝拼接无藏污缝隙，划伤可打磨翻新不必整台报废，氢氧化铝填料难燃抑烟</li>
+              <li><strong>3 种桌面可选</strong>：同步提供<strong>再生塑料环保台面（ESG 可选）</strong>与温润木质台面按预算选配</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- S07: MODULAR LIFECYCLE & SERVICEABILITY -->
+    <section id="modular" class="section section-light">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <p class="eyebrow">05 MODULAR LIFECYCLE · 装配式迭代 · 组件化交付 · 运维便利</p>
+          <h2 class="section-title">换一个设备，不必动整张桌子</h2>
+          <p class="section-desc">
+            从进场组装到十年运维，全生命周期都按模块运转，告别“坏一台设备整窗停用、一处升级整台淘汰”。
+          </p>
+        </div>
+
+        <div class="bento-3">
+          <div class="bento-card" data-aos="fade-up" data-aos-delay="0">
+            <span class="bento-num">01</span>
+            <h3>组件化轻便交付</h3>
+            <p>告别大件整装进不了电梯、安装需停厅的困扰。散件规范运输成本可控，逐件轻便搬运，现场无需重型机具高效组装。</p>
+            <div class="bento-img-wrap parallax-frame">
+              <img src="./renders/03_staff_view.jpg" alt="工作人员视角展示模块化桌体与收纳" data-parallax="0.1" />
+            </div>
+          </div>
+          <div class="bento-card" data-aos="fade-up" data-aos-delay="100">
+            <span class="bento-num">02</span>
+            <h3>单点运维不停窗</h3>
+            <p>全部集成外设统一归入独立小体积设备模块，与桌体分离。单点故障只换该模块，窗口间隙即可完成，办公秩序不受打扰。</p>
+            <div class="bento-stat-box">
+              <strong>01 独立模块</strong>
+              <span>维修无需搬走整桌 · 迭代只付模块级费用</span>
+            </div>
+          </div>
+          <div class="bento-card" data-aos="fade-up" data-aos-delay="200">
+            <span class="bento-num">03</span>
+            <h3>部件级持续迭代</h3>
+            <p>碳纤维件、实体面材台面、金属骨架、收纳与设备模块均可独立升级，支持多版本并行与分级配置报价，一处升级不牵动整体。</p>
+            <div class="bento-stat-box">
+              <strong>一次装配 · 持续进化</strong>
+              <span>迭代成本从换一张桌，降为换一个部件</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- S08: OPEN COMPATIBILITY & SW/HW DECOUPLING -->
+    <section id="decoupling" class="section section-tint">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <p class="eyebrow">06 OPEN COMPATIBILITY &amp; DECOUPLING · 开放兼容与软硬解耦</p>
+          <h2 class="section-title">集成什么，你说了算</h2>
+          <p class="section-desc">
+            集成是选项，不是默认全配。保护甲方既有信息化投资，破除软硬强制捆绑，把选择权与议价权完整交还客户。
+          </p>
+        </div>
+
+        <div class="decouple-grid">
+          <div class="decouple-card" data-aos="fade-up" data-aos-delay="0">
+            <span class="dc-kicker">开放利旧 · 06 类既有外设</span>
+            <h3>未到报废年限，均可平移沿用</h3>
+            <p>契合资产配置标准，老窗口与老大厅的在役设备经尺寸与接口适配即可直接纳入新桌体，无需重复采购。</p>
+            <div class="chip-grid">
+              <span>信创 / Windows 主机</span>
+              <span>打印机</span>
+              <span>高拍仪</span>
+              <span>扫码枪</span>
+              <span>身份证识别器</span>
+              <span>其余既有外设</span>
+            </div>
+          </div>
+
+          <div class="decouple-card" data-aos="fade-up" data-aos-delay="110">
+            <span class="dc-kicker">分级配置 · 价格可控</span>
+            <h3>按需选配，丰俭由人</h3>
+            <p>免钣金整机前置模具投入 + 部件标准化量产 + 物流按件计费，同等集成度更低价格；先上必需项，后期按业务分批追加。</p>
+            <ul class="check-pill-list">
+              <li><span class="check-mark" aria-hidden="true">✓</span>基础桌体与强弱电走线空腔（标配）</li>
+              <li><span class="check-mark" aria-hidden="true">✓</span>透明 LED 叫号屏与氛围灯</li>
+              <li><span class="check-mark" aria-hidden="true">✓</span>沿用甲方既有主机 / 打印机 / 高拍仪</li>
+              <li><span class="check-mark" aria-hidden="true">✓</span>增配内置香氛与再生塑料环保台面</li>
+            </ul>
+          </div>
+
+          <div class="decouple-card" data-aos="fade-up" data-aos-delay="220">
+            <span class="dc-kicker">软硬解耦 · 客户主权</span>
+            <h3>分合由你，绝不强制捆绑</h3>
+            <p>桌体与硬件可独立采购，硬件品牌可自选；接口层开放对接甲方既有政务系统，不锁定单一软件供应商；需要时亦可联合专业政务软件伙伴一体交付。</p>
+            <div class="sovereignty-badge">
+              ✓ 硬件可单买 &nbsp;·&nbsp; ✓ 系统开放对接 &nbsp;·&nbsp; ✓ 亦可联合体交付
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- S09: LIGHT RENEWAL & ERGONOMIC SCALE (Parallax + Animated Counters) -->
+    <section id="scale" class="section section-light">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <p class="eyebrow">07 LIGHT RENEWAL &amp; ERGONOMICS · 轻量改造与人机尺度</p>
+          <h2 class="section-title">只换窗口，不换大厅</h2>
+          <p class="section-desc">
+            现场只拆除老旧窗口，墙、顶、地完全不动；桌与桌手拉手空腔走线，地面无明管明线，少量预算即可完成旧厅微更新。
+          </p>
+        </div>
+
+        <div class="scale-layout">
+          <div class="scale-visual parallax-frame" data-aos="fade-right">
+            <img src="./renders/07_top_ergonomics.jpg" alt="顶视人机尺度与平面结构" data-parallax="0.16" />
+          </div>
+          <div class="scale-metrics" data-aos="fade-left">
+            <div class="metric-item">
+              <div class="metric-val"><em class="count-num" data-target="1500">1500</em><span>–1600 mm</span></div>
+              <h4>基准展开面宽</h4>
+              <p>经政务中心实地布局调研推敲，兼顾单窗舒适操作与有限大厅展开面的最大排布数量。</p>
+            </div>
+            <div class="metric-item">
+              <div class="metric-val"><em class="count-num" data-target="2000">2000</em><span>–3000 mm</span></div>
+              <h4>可变适配进深</h4>
+              <p>可按大厅柱网与通道条件灵活调节深度，与既有空间尺寸自然协调。</p>
+            </div>
+            <div class="metric-item">
+              <div class="metric-val"><em class="count-num" data-target="750">750</em><span>–780 mm</span></div>
+              <h4>无级调节台面高</h4>
+              <p>基于 75 cm 标准写字桌高度可无级上调至 78 cm，久坐办公与站立接待皆舒适。</p>
+            </div>
+            <div class="layout-pills">
+              <span>5 种空间组合：</span>
+              <em>一字形</em><em>弧形</em><em>S 形</em><em>圆形/椭圆岛形</em><em>三两成组受理岛</em>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- S10: CATEGORY COMPARISON & RESOURCES -->
+    <section id="resources" class="section section-tint">
+      <div class="container">
+        <div class="section-head section-head-wide" data-aos="fade-up">
+          <p class="eyebrow">08 CATEGORY DIFFERENCE &amp; RESOURCES · 品类代差与选型资料</p>
+          <h2 class="section-title title-nowrap-pc">从“台面设备盒”到“桌体本体产品化”</h2>
+        </div>
+
+        <p class="compare-scroll-hint" aria-hidden="true">← 左右滑动查看完整品类对比 →</p>
+        <div class="compare-wrap" data-aos="fade-up" data-aos-delay="60">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>选型维度</th>
+                <th>传统“台面设备盒 + 另配办公桌”</th>
+                <th class="col-us">三工 · 一体式超级柜台</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>产品形态</td><td>仅集成台面设备盒，桌体另行招标拼装</td><td class="col-us">桌体本体即产品，承重/走线/收纳/设备一体成型</td></tr>
+              <tr><td>环保与投用</td><td>常规板材家具，需空置散味</td><td class="col-us">无醛无苯无 TVOC，附材质声明，交付即投用</td></tr>
+              <tr><td>改造与动土</td><td>常牵动硬装与地面开槽，审批难</td><td class="col-us">零硬装微更新，墙顶地不动，空腔手拉手走线</td></tr>
+              <tr><td>服务模式</td><td>固定柜台，转向肩并肩需拆改</td><td class="col-us">三模式直接切换（面对面/肩并肩/双席位）+ 两模式扩展</td></tr>
+              <tr><td>设备利旧</td><td>封闭式整机内置不可换</td><td class="col-us">开放接纳 6 类既有外设，集成项任选、分批投入</td></tr>
+              <tr><td>软硬主权</td><td>常见软硬捆绑搭售</td><td class="col-us">软硬彻底解耦，硬件可单买、系统开放对接</td></tr>
+              <tr><td>运维与迭代</td><td>单点故障或过时常需整台返修</td><td class="col-us">设备模块与桌体部件独立拆换，不停窗、成本可控</td></tr>
+              <tr><td>美学与 ESG</td><td>厚重黑白灰挡板，无再生与换色</td><td class="col-us">纤薄通透 + 亚克力可变色系 + 金属循环/再生塑料可选</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="cta-banner" data-aos="zoom-in">
+          <div class="cta-text">
+            <h3>带着场地尺寸与窗口需求，获取定制 3D 排布与利旧方案</h3>
+            <p>支持新建大厅统排与旧厅局部微更新 · 随项目提供材料环保声明与标配/选配清单</p>
+          </div>
+          <div class="cta-buttons">
+            <a href="#explore-3d" class="btn-pill btn-pill-dark">回到 3D 交互体验</a>
+            <button id="btn-consult" class="btn-pill btn-pill-olive" type="button">预约方案与手册获取</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>三工科技 · 一体式超级柜台（Integrated Super Counter）</span>
+      <span>产品参数与环保说明以三工科技最新交付文件为准 · 严守软硬解耦原则</span>
+    </div>
+  </footer>
+
+  <!-- Lightweight Consultation Modal -->
+  <div id="consult-modal" class="modal" hidden>
+    <div class="modal-card">
+      <button id="modal-close" class="modal-x" type="button">&times;</button>
+      <p class="eyebrow">PROJECT INQUIRY</p>
+      <h3>预约一体式超级柜台方案与资料包</h3>
+      <p class="modal-sub">请留下项目基本信息，我们将提供《产品特点说明》《快速指南》PDF 与大厅 3D 排布试算。</p>
+      <form id="consult-form" class="modal-form">
+        <input type="text" required placeholder="您的姓名 / 单位名称" />
+        <input type="tel" required placeholder="联系电话或微信" />
+        <select>
+          <option>项目类型：旧政务大厅局部微更新</option>
+          <option>项目类型：新建政务服务中心整厅规划</option>
+          <option>项目类型：样板窗口试点（1–5 席位）</option>
+        </select>
+        <textarea rows="3" placeholder="选填：预计窗口数量、场地展开面尺寸、是否有既有设备需利旧"></textarea>
+        <button type="submit" class="btn-pill btn-pill-dark" style="width:100%">提交需求</button>
+      </form>
+    </div>
+  </div>
+
+  
+</body>
+</html>
